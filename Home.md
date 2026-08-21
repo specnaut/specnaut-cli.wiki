@@ -10,7 +10,7 @@ true.
 | :--- | :--- |
 | Install, commands, harnesses, agents | [specnaut.com](https://specnaut.com) |
 | Machine-readable docs for an LLM | [specnaut.com/llms.txt](https://specnaut.com/llms.txt) |
-| What changed between releases | [CHANGELOG.md](https://github.com/specnaut/specnaut-cli/blob/main/CHANGELOG.md) |
+| What changed between releases | [Releases](https://github.com/specnaut/specnaut-cli/releases) |
 | Upgrading across a breaking change | [UPGRADING.md](https://github.com/specnaut/specnaut-cli/blob/main/UPGRADING.md) |
 | Contributing | [CONTRIBUTING.md](https://github.com/specnaut/specnaut-cli/blob/main/CONTRIBUTING.md) |
 | Issues and discussion | [Issues](https://github.com/specnaut/specnaut-cli/issues) |
